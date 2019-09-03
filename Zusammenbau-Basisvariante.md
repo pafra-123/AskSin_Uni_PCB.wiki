@@ -1,4 +1,4 @@
-### Zusammenbau AskSin_Uni_PCB
+### Zusammenbau Basisvariante AskSin_Uni_PCB
 
 Zuerst sollten die SMD-Bauteile auf die Platine gelötet werden.
 Die Bestückung erfolgt je nach Verwendungszweck (siehe oben).
